@@ -1,4 +1,5 @@
 # AdLens
+[![CI](https://github.com/devrajraisal/adlens/actions/workflows/ci.yml/badge.svg)](https://github.com/devrajraisal/adlens/actions/workflows/ci.yml)
 
 A private, in-browser dashboard for ad campaign data. Drop in a CSV export and get KPIs, plain language insights, and charts in seconds. Nothing is uploaded anywhere.
 
